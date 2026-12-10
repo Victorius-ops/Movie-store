@@ -18,9 +18,8 @@ If you are developing a production application, we recommend using TypeScript wi
 
 A modern web application for searching, filtering, and exploring movies, built with React and TypeScript.
 
-🔗 **Live Demo:** [View on Vercel](https://vercel.app)
+🔗 **Live Demo:** [View on Vercel](https://movie-store-smoky.vercel.app)
 
-![App Preview](./screenshots/preview.png)
 
 ## ✨ Key Features
 - **Movie Search & Filtering:** Real-time search by title and dynamic filtering by categories/genres.
